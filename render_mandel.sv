@@ -1,6 +1,4 @@
-// Project F: Render Mandelbrot Set with Supersampling
-// (C)2023 Will Green, open source hardware released under the MIT License
-// Learn more at https://projectf.io/posts/mandelbrot-set-verilog/
+
 
 `default_nettype none
 `timescale 1ns / 1ps
