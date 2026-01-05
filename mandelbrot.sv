@@ -1,6 +1,3 @@
-// Project F: Fixed-Point Mandelbrot Set
-// (C)2023 Will Green, open source hardware released under the MIT License
-// Learn more at https://projectf.io/posts/mandelbrot-set-verilog/
 
 // Is (re,im) in the Mandelbrot set?
 
