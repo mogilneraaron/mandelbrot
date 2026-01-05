@@ -1,6 +1,4 @@
-// Project F Library - 1280x720p60 Display
-// (C)2022 Will Green, open source hardware released under the MIT License
-// Learn more at https://projectf.io
+
 
 `default_nettype none
 `timescale 1ns / 1ps
